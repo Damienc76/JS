@@ -115,15 +115,15 @@
 let nb_mystere = Math.floor(Math.random() * 1000) + 1;
 console.log(nb_mystere);
 
-var saisie = prompt("Choisir un nombre ")
-var nb_saisie = Number(saisie)
-while (!Number.isInteger(nb_saisie) || nb_saisie <=0){
+var saisie = prompt("Choisir un nombre ");
+var nb_saisie = Number(saisie);
+while (!Number.isInteger(nb_saisie) || nb_saisie <= 0) {
   saisie = prompt("Saisir un nombre entier et positif");
   nb_saisie = Number(saisie);
 }
-while (nb_saisie != nb_mystere){
-  if (nb_saisie > nb_mystere){
-    console.log("Chiffre trop haut")
-  }else if (nb_saisie<nb_mystere)
-
+while (nb_saisie != nb_mystere) {
+  if (nb_saisie > nb_mystere) {
+    console.log("Chiffre trop haut");
+  } else if (nb_saisie < nb_mystere) {
+  }
 }
